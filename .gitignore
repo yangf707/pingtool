@@ -1,0 +1,19 @@
+# Compiled binaries (distributed via GitHub Releases, not tracked in git)
+*.exe
+*.dll
+*.tmp
+*.bak
+
+# Local runtime config / exported reports
+config.json
+ping-result-*.csv
+ping-report-*.html
+ping-log-*.txt
+dns-check-*.csv
+lan-devices-*.csv
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
